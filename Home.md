@@ -28,3 +28,27 @@
 ### Aria-hidden="true" elements do not contain focusable descendents
 * Deze code zorgt ervoor dat als mensen met een screen reader de website bekijken dit interactive element niet word voorgelezen omdat dit element alleen visueel van toepassing is.
 
+# Handmatige accessibility Review 
+## Start with the keyboard.
+### Zorg ervoor dat er een zichtbare stijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbord invoer.
+* Als ik de op de site navigeer met behulp van de tab knop dan zie ik door middel van een blauw vierkant om de tekst waar ik op de site ben.
+
+### Controleer of de focus volgorde van het toetsenbord overeenkomt met de visuele lay-out.
+* De site navigeert goed over elk element zoals het bedoeld is.
+
+### Verwijder onzichtbare focusseerbare elementen. 
+* Dit is niet van toepassing op deze website.
+
+## Try it with a screen reader.
+* Check all images for proper alt text. 
+* * Niet alle images hebben een goede description bij de alt tag.
+* Check all controls for a label.
+* * De menus hebben geen aria-labels.
+* The flow of information should make sense.
+* * De volgorde van de screen reader was logisch en verliep goed.
+
+## Interactive elements
+* Interactive elements, like links and buttons, should be distinguishable from non-interactive elements.
+* * De links en knoppen op de website zijn duidelijk door de borders er omheen of er staat een underlining onder de link.
+* Similar to the focus requirement, interactive elements like links and buttons require a hover state for mouse users so they know if they are hovering over something clickable.
+* * 
