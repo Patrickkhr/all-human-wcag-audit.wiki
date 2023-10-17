@@ -10,7 +10,7 @@
 
 ### Links do not have a discernible name
 * Probleem: De links hebben geen text of een description.
-* Oplossing: de tekst een aria-label="" te geven dit is ook nog voor screen readers.
+* Oplossing: de tekst een aria-label="" te geven, dit is ook nodig voor screen readers.
 
 --
 ```html
@@ -51,4 +51,4 @@
 * Interactive elements, like links and buttons, should be distinguishable from non-interactive elements.
 * * De links en knoppen op de website zijn duidelijk door de borders er omheen of er staat een underlining onder de link.
 * Similar to the focus requirement, interactive elements like links and buttons require a hover state for mouse users so they know if they are hovering over something clickable.
-* * 
+* * De buttons hebben een hover effect, bij hover word de background van de button geel en de tekst blauw.
