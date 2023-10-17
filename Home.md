@@ -52,3 +52,11 @@
 * * De links en knoppen op de website zijn duidelijk door de borders er omheen of er staat een underlining onder de link.
 * Similar to the focus requirement, interactive elements like links and buttons require a hover state for mouse users so they know if they are hovering over something clickable.
 * * De buttons hebben een hover effect, bij hover word de background van de button geel en de tekst blauw.
+
+## Take advantage of headings and landmarks
+* Make proper use of h1-h6 hierarchy.
+* * De main van de site begint met een H3 en de section daar onder heeft een H2. De h1-h6 hierarchy is dus niet goed.
+* Use landmark elements and roles so users can bypass repetitive content.
+* * De site heeft nav, main en sections waar de gebruiker naar toe kan skippen indien nodig.
+* Avoid role="application" unless you have prior experience working with it.
+* * Ik het kan zelf niet vinden in de code maar ik heb het idee dat het niet word gebruikt op de website.
