@@ -66,3 +66,6 @@
 
 **Avoid role="application" unless you have prior experience working with it.**
 * Ik het kan zelf niet vinden in de code maar ik heb het idee dat het niet word gebruikt op de website.
+
+## Feedback Tom
+* Je zou bij de teksten foto’s en stukjes code kunnen toevoegen zodat het duidelijker word.
