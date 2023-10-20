@@ -32,6 +32,7 @@
 ## Start with the keyboard.
 **Zorg ervoor dat er een zichtbare stijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbord invoer.**
 * Als ik de op de site navigeer met behulp van de tab knop dan zie ik door middel van een blauw vierkant om de tekst waar ik op de site ben.
+* De Site heeft een skip button om de nav bar over te slaan en meteen naar de hoofdinhoud tegaan.
 
 **Controleer of de focus volgorde van het toetsenbord overeenkomt met de visuele lay-out.**
 * De site navigeert goed over elk element zoals het bedoeld is.
